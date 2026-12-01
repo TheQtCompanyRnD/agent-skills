@@ -6,7 +6,7 @@
   },
   "metadata": {
     "description": "Official agentic engineering skills and tools for Qt software development",
-    "version": "1.8.2"
+    "version": "1.9.0"
   },
   "plugins": [
     {
